@@ -1,0 +1,6 @@
+@REMWebServicesMuleProject.Server_HostAddress = http://localhost:5119
+
+GET {{REMWebServicesMuleProject.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

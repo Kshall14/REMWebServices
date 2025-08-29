@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|c:\\users\\kevin.hall\\source\\repos\\remwebservicesmuleproject\\remwebservicesmuleproject.client\\src\\pages\\webpromotions.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|solutionrelative:remwebservicesmuleproject.client\\src\\pages\\webpromotions.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|c:\\users\\kevin.hall\\source\\repos\\remwebservicesmuleproject\\remwebservicesmuleproject.client\\src\\components\\databasedynamictable.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|solutionrelative:remwebservicesmuleproject.client\\src\\components\\databasedynamictable.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|c:\\users\\kevin.hall\\source\\repos\\remwebservicesmuleproject\\remwebservicesmuleproject.client\\src\\components\\dynamicdrawerform.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|solutionrelative:remwebservicesmuleproject.client\\src\\components\\dynamicdrawerform.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|c:\\users\\kevin.hall\\source\\repos\\remwebservicesmuleproject\\remwebservicesmuleproject.client\\src\\pages\\mainpage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|solutionrelative:remwebservicesmuleproject.client\\src\\pages\\mainpage.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|c:\\users\\kevin.hall\\source\\repos\\remwebservicesmuleproject\\remwebservicesmuleproject.client\\src\\components\\layout.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|solutionrelative:remwebservicesmuleproject.client\\src\\components\\layout.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|c:\\users\\kevin.hall\\source\\repos\\remwebservicesmuleproject\\remwebservicesmuleproject.client\\src\\components\\remheader.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|solutionrelative:remwebservicesmuleproject.client\\src\\components\\remheader.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|c:\\users\\kevin.hall\\source\\repos\\remwebservicesmuleproject\\remwebservicesmuleproject.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2153E70-7466-DE30-3AAA-0B4DB131C56E}|remwebservicesmuleproject.client\\remwebservicesmuleproject.client.esproj|solutionrelative:remwebservicesmuleproject.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EC1D2E-12E1-4A92-B078-F8EA1CE0EDFB}|REMWebServicesMuleProject.Server\\REMWebServicesMuleProject.Server.csproj|c:\\users\\kevin.hall\\source\\repos\\remwebservicesmuleproject\\remwebservicesmuleproject.server\\remwebservicesmuleproject.server.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D8EC1D2E-12E1-4A92-B078-F8EA1CE0EDFB}|REMWebServicesMuleProject.Server\\REMWebServicesMuleProject.Server.csproj|solutionrelative:remwebservicesmuleproject.server\\remwebservicesmuleproject.server.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 248,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DynamicDrawerForm.jsx",
+              "DocumentMoniker": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Components\\DynamicDrawerForm.jsx",
+              "RelativeDocumentMoniker": "remwebservicesmuleproject.client\\src\\Components\\DynamicDrawerForm.jsx",
+              "ToolTip": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Components\\DynamicDrawerForm.jsx",
+              "RelativeToolTip": "remwebservicesmuleproject.client\\src\\Components\\DynamicDrawerForm.jsx",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-29T19:06:10.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Layout.jsx",
+              "DocumentMoniker": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Components\\Layout.jsx",
+              "RelativeDocumentMoniker": "remwebservicesmuleproject.client\\src\\Components\\Layout.jsx",
+              "ToolTip": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Components\\Layout.jsx",
+              "RelativeToolTip": "remwebservicesmuleproject.client\\src\\Components\\Layout.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-29T18:18:58.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebPromotions.jsx",
+              "DocumentMoniker": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Pages\\WebPromotions.jsx",
+              "RelativeDocumentMoniker": "remwebservicesmuleproject.client\\src\\Pages\\WebPromotions.jsx",
+              "ToolTip": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Pages\\WebPromotions.jsx",
+              "RelativeToolTip": "remwebservicesmuleproject.client\\src\\Pages\\WebPromotions.jsx",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAIcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-29T17:30:48.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseDynamicTable.jsx",
+              "DocumentMoniker": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Components\\DatabaseDynamicTable.jsx",
+              "RelativeDocumentMoniker": "remwebservicesmuleproject.client\\src\\Components\\DatabaseDynamicTable.jsx",
+              "ToolTip": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Components\\DatabaseDynamicTable.jsx",
+              "RelativeToolTip": "remwebservicesmuleproject.client\\src\\Components\\DatabaseDynamicTable.jsx",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-29T16:32:47.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "main.jsx",
+              "DocumentMoniker": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\main.jsx",
+              "RelativeDocumentMoniker": "remwebservicesmuleproject.client\\src\\main.jsx",
+              "ToolTip": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\main.jsx",
+              "RelativeToolTip": "remwebservicesmuleproject.client\\src\\main.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-29T15:01:11.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "REMHeader.jsx",
+              "DocumentMoniker": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Components\\REMHeader.jsx",
+              "RelativeDocumentMoniker": "remwebservicesmuleproject.client\\src\\Components\\REMHeader.jsx",
+              "ToolTip": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Components\\REMHeader.jsx",
+              "RelativeToolTip": "remwebservicesmuleproject.client\\src\\Components\\REMHeader.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-29T14:40:20.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "REMWebServicesMuleProject.Server",
+              "DocumentMoniker": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\REMWebServicesMuleProject.Server\\REMWebServicesMuleProject.Server.csproj",
+              "RelativeDocumentMoniker": "REMWebServicesMuleProject.Server\\REMWebServicesMuleProject.Server.csproj",
+              "ToolTip": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\REMWebServicesMuleProject.Server\\REMWebServicesMuleProject.Server.csproj",
+              "RelativeToolTip": "REMWebServicesMuleProject.Server\\REMWebServicesMuleProject.Server.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-29T14:10:53.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.jsx",
+              "DocumentMoniker": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Pages\\MainPage.jsx",
+              "RelativeDocumentMoniker": "remwebservicesmuleproject.client\\src\\Pages\\MainPage.jsx",
+              "ToolTip": "C:\\Users\\kevin.hall\\source\\repos\\REMWebServicesMuleProject\\remwebservicesmuleproject.client\\src\\Pages\\MainPage.jsx",
+              "RelativeToolTip": "remwebservicesmuleproject.client\\src\\Pages\\MainPage.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-08-29T15:00:15.419Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
